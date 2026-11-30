@@ -15,7 +15,7 @@ A digital restaurant menu built with **Django and Bootstrap**. Dishes are groupe
 - **QR Code Generator:** `qr.py` creates a QR code (`qr.png`) that links to the menu.
 - **Responsive UI:** Styled with Bootstrap 5.
 
-## 🌐 Pages
+## Pages
 
 | URL | Description |
 | --- | --- |
